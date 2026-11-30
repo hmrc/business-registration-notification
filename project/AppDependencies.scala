@@ -20,7 +20,7 @@ import sbt.*
 private object AppDependencies {
 
   val playVersion             =  "-play-30"
-  val bootstrapPlay           =  "10.4.0"
+  val bootstrapPlay           =  "10.9.0"
   val domainVersion           =  "11.0.0"
   val scalaTestPlusVersion    =  "7.0.2"
   val flexmarkVersion         =  "0.64.8"
